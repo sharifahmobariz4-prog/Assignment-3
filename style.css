@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ======== Body ======== */
+body {
+    background: #000;
+    color: #fff;
+    text-align: center;
+}
+
+/* ======== Title ======== */
+h1 {
+    text-shadow: 0 0 15px #fa136f, 0 0 30px #eae315;
+    margin: 40px 0 30px 0;
+    font-size: 2.8rem;
+}
+.theater {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ======== Video ======== */
+video {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 12px;
+    box-shadow: 0 0 40px rgba(2, 188, 245, 0.918);
+    margin-bottom: 30px;
+}
+
+/* ======== Buttons Container ======== */
+.buttons {
+    margin-top: 10px;
+}
+
+/* ======== Buttons ======== */
+button {
+    padding: 14px 28px;
+    margin: 8px;
+    border: 2px solid #00cfff;
+    background: transparent;
+    color: #00cfff;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 200, 255, 0.4);
+}
+
+/* ======== Buttons Hover ======== */
+button:hover {
+    background: #d26fd0;
+    color: #e01cb9;
+    box-shadow: 0 0 25px #ffea00;
+    transform: scale(1.05);
+}
+
+/* ======== About / Sections ======== */
+.about {
+    padding: 80px 10%;
+    background: #060b14; /* کمی روشن‌تر از پس زمینه اصلی */
+    border-radius: 12px;
+    margin: 50px auto;
+    max-width: 1000px;
+}
+
+.about h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #00cfff;
+}
+
+.about p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #ccc;
+    max-width: 900px;
+    margin: auto;
+}
+/* ===== FOOTER ===== */
+.footer {
+    position: relative;
+    background: radial-gradient(circle at top, #1a1a1a, #000);
+    padding: 70px 20px 50px;
+    text-align: center;
+    border-top: 2px solid #20b7e1;
+    overflow: hidden;
+}
+
+/* Glow Effect */
+.footer-glow {
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 500px;
+    height: 120px;
+    background: radial-gradient(circle, rgba(212,175,55,0.6), transparent 70%);
+    filter: blur(25px);
+}
+
+/* Name */
+.footer-name {
+    font-size: 2.2rem;
+    color: #37a5d4;
+    text-shadow: 0 0 15px rgba(212,175,55,0.9);
+    margin-bottom: 10px;
+}
+
+/* Tagline */
+.footer-tagline {
+    color: #ccc;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* ===== STAR RATING ===== */
+.rating {
+    direction: rtl;
+    display: inline-flex;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    font-size: 2.2rem;
+    color: #555;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover */
+.rating label:hover,
+.rating label:hover ~ label {
+    color: #ffd700;
+    text-shadow: 0 0 12px #ffd700;
+}
+
+/* Selected */
+.rating input:checked ~ label {
+    color: #ffd700;
+    text-shadow: 0 0 18px #ffd700;
+}
+
+/* Copyright */
+.footer-copy {
+    font-size: 0.95rem;
+    color: #aaa;
+}
+
+.footer-copy span {
+    color: #d4af37;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(212,175,55,0.8);
+}

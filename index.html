@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sharifah-MOVIE-THEATER</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <h1>🌟 Welcome to Sharifah Movie Theater🎬</h1>
+  <section class="theater">
+    <video id="movie" controls aria-label="Mars documentary video"><source src="video.mp4" type="video/mp4"></video>
+    
+
+<div class="buttons">
+  <button onclick="playVideo()"> ▶️Play</button>
+  <button onclick="pauseVideo()">⏸️Pause</button>
+  <button onclick="restartVideo()">🔁Restart</button>
+</div>
+</section>
+<section class="about">
+  <h2>About This Movie</h2>
+   <p>
+       Mars is the fourth planet from the Sun and is commonly known as the Red Planet🔴 because of its reddish color caused by iron oxide on its surface.It is a rocky planet with features such as mountains, valleys, and vast deserts 🏔️, making it somewhat similar to Earth 🌍. 
+    </p>
+</section>
+
+<footer class="footer">
+    <div class="footer-glow"></div>
+
+    <h2 class="footer-name">🎬 Sharifah Movie Theater</h2>
+    <p class="footer-tagline">Created with passion • Space • Cinema ✨</p>
+
+    <!-- STAR RATING -->
+    <div class="rating">
+        <input type="radio" name="star" id="star5">
+        <label for="star5">★</label>
+
+        <input type="radio" name="star" id="star4">
+        <label for="star4">★</label>
+
+        <input type="radio" name="star" id="star3">
+        <label for="star3">★</label>
+
+        <input type="radio" name="star" id="star2">
+        <label for="star2">★</label>
+
+        <input type="radio" name="star" id="star1">
+        <label for="star1">★</label>
+    </div>
+
+    <p class="footer-copy">
+        © 2026 • Designed & Developed by <span>Sharifah</span>
+    </p>
+</footer>
+
+<script>
+    const video = document.getElementById("movie");
+
+    function playVideo() { video.play(); }
+    function pauseVideo() { video.pause(); }
+    function restartVideo() { 
+        video.currentTime = 0;
+        video.play();
+    }
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+  
